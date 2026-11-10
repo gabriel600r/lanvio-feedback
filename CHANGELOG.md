@@ -2,6 +2,10 @@
 
 Lo que fue llegando a la app. Lo de arriba es lo más nuevo. · [English](CHANGELOG-en.md)
 
+## 1.0.2 — arreglo
+
+- Si Google Play se actualizaba mientras Lanvio seguía abierta en segundo plano, la compra de Lanvio Pro y «Restaurar compra» podían quedar trabadas hasta reiniciar la app. Ahora Lanvio rehace la conexión con Google Play sola y, si no contesta, te avisa.
+
 ## 1.0.1 — arreglos
 
 - Si el celular cambia de red, la dirección y el código QR del servidor se actualizan solos. Antes quedaba la dirección vieja y los otros equipos no podían conectarse.

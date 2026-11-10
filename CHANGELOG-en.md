@@ -2,6 +2,10 @@
 
 What has reached the app, newest first. · [Español](CHANGELOG.md)
 
+## 1.0.2 — fix
+
+- If Google Play updated itself while Lanvio stayed open in the background, buying Lanvio Pro and "Restore purchase" could get stuck until the app was restarted. Lanvio now reconnects to Google Play by itself and tells you if it doesn't answer.
+
 ## 1.0.1 — fixes
 
 - When the phone switches networks, the server address and QR code update by themselves. The old address used to stay, so other devices couldn't connect.
