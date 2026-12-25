@@ -2,6 +2,12 @@
 
 Lo que fue llegando a la app. Lo de arriba es lo más nuevo. · [English](CHANGELOG-en.md)
 
+## 1.0.3 — arreglos
+
+- Si Android cerraba Lanvio en segundo plano para liberar memoria, la notificación podía seguir diciendo «Servidor activo» sin que nada contestara. Ahora el servidor vuelve solo.
+- Si sacás Lanvio de las apps recientes y la abrís de nuevo, encuentra el servidor que seguía prendido. Antes decía «Apagado» y, al iniciarlo, se quedaba en «Iniciando…».
+- «Detener» en la notificación funciona también con la app cerrada.
+
 ## 1.0.2 — arreglo
 
 - Si Google Play se actualizaba mientras Lanvio seguía abierta en segundo plano, la compra de Lanvio Pro y «Restaurar compra» podían quedar trabadas hasta reiniciar la app. Ahora Lanvio rehace la conexión con Google Play sola y, si no contesta, te avisa.

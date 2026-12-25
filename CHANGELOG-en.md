@@ -2,6 +2,12 @@
 
 What has reached the app, newest first. · [Español](CHANGELOG.md)
 
+## 1.0.3 — fixes
+
+- If Android closed Lanvio in the background to free memory, the notification could keep saying "Server on" with nothing answering. The server now comes back by itself.
+- If you swipe Lanvio away from recent apps and open it again, it finds the server that was still running. It used to say "Off" and, when started, stayed on "Starting…".
+- "Stop" on the notification also works with the app closed.
+
 ## 1.0.2 — fix
 
 - If Google Play updated itself while Lanvio stayed open in the background, buying Lanvio Pro and "Restore purchase" could get stuck until the app was restarted. Lanvio now reconnects to Google Play by itself and tells you if it doesn't answer.
