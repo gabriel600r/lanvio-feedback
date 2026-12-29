@@ -2,6 +2,10 @@
 
 What has reached the app, newest first. · [Español](CHANGELOG.md)
 
+## 1.0.4 — Share Lanvio
+
+- "Share Lanvio", in Settings > General: it sends a picture of what the app does and a ready-made message with the Google Play link, through WhatsApp, email or any app you pick. It goes out in English or Spanish, whichever you use in Lanvio.
+
 ## 1.0.3 — fixes
 
 - If Android closed Lanvio in the background to free memory, the notification could keep saying "Server on" with nothing answering. The server now comes back by itself.

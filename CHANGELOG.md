@@ -2,6 +2,10 @@
 
 Lo que fue llegando a la app. Lo de arriba es lo más nuevo. · [English](CHANGELOG-en.md)
 
+## 1.0.4 — Compartir Lanvio
+
+- «Compartir Lanvio», en Ajustes → General: manda una imagen con lo que hace la app y un mensaje ya armado, con el enlace de Google Play, por WhatsApp, por correo o por la app que elijas. Sale en español o en inglés, según el idioma que uses en Lanvio.
+
 ## 1.0.3 — arreglos
 
 - Si Android cerraba Lanvio en segundo plano para liberar memoria, la notificación podía seguir diciendo «Servidor activo» sin que nada contestara. Ahora el servidor vuelve solo.
