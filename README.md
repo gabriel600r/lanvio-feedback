@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/logo.png" alt="Lanvio" width="140" style="border-radius: 28px;"/>
-  <h1>Lanvio: Test de velocidad LAN</h1>
-  <p><b>Medí la velocidad real de tu Wi-Fi y tu red local. Tu celu es el servidor.</b></p>
+  <h1>Lanvio: Velocidad LAN y WiFi</h1>
+  <p><b>Test de velocidad de tu red local y WiFi. Tu celu es el servidor, sin internet.</b></p>
 
   <a href="https://play.google.com/store/apps/details?id=com.egeainc.lanvio">
     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/es_badge_web_generic.png" alt="Disponible en Google Play" height="76"/>
@@ -28,9 +28,17 @@
 
 ## Tu red, medida de verdad
 
-Lanvio convierte tu celular o tablet en un servidor de pruebas de velocidad para tu red local. Desde la computadora, otro celular o una tablet abrís en el navegador la dirección que te muestra Lanvio y medís la velocidad real entre esos equipos, por Wi-Fi o por cable. Sin instalar nada en la otra punta y sin pasar por internet.
+¿Es tu internet o es tu WiFi? Lanvio mide la velocidad de tu red local, entre tus propios equipos, sin usar internet.
 
-Ideal para saber cuánto rinde de verdad tu router, comparar 2,4 GHz con 5 GHz, encontrar los rincones donde el Wi-Fi cae o validar una instalación de red.
+Tu celular o tablet se convierte en el servidor de la prueba: abrís su dirección en el navegador de una computadora, una tablet u otro celular y empezás a medir. En la otra punta no se instala nada.
+
+**Para qué sirve**
+
+- Saber si el problema es el WiFi o tu proveedor: si la red local anda rápido, no es el WiFi.
+- Comparar ambientes, 2,4 GHz con 5 GHz, o antes y después de mover el router.
+- Probar un repetidor, un sistema mesh o un cable Ethernet.
+- Ver si el WiFi es lo que frena las copias a un NAS.
+- Verificar la velocidad y el bufferbloat después de una instalación.
 
 <div align="center">
   <img src="./assets/es/captura1.png" alt="Medí tu red de verdad" width="190"/>

@@ -2,6 +2,14 @@
 
 Lo que fue llegando a la app. Lo de arriba es lo más nuevo. · [English](CHANGELOG-en.md)
 
+## 1.0.5 — mediciones más precisas
+
+- La subida ya no sale baja cuando el otro equipo es lento.
+- La pérdida de paquetes se mide con muchas más muestras. Cuando no se puede medir, el detalle de la prueba muestra «—»; antes decía «-1.0 %».
+- La nota de bufferbloat ya no le carga a la red la demora que agrega el propio celular: puede salir mejor que las que tenés guardadas.
+- Si la conexión se corta en el medio, la prueba se cancela y te avisa, en vez de guardar un resultado falso.
+- La tarjeta «Enlace Wi-Fi» aclara que, si el otro equipo también está por Wi-Fi, se llega a la mitad o menos.
+
 ## 1.0.4 — Compartir Lanvio
 
 - «Compartir Lanvio», en Ajustes → General: manda una imagen con lo que hace la app y un mensaje ya armado, con el enlace de Google Play, por WhatsApp, por correo o por la app que elijas. Sale en español o en inglés, según el idioma que uses en Lanvio.

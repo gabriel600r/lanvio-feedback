@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/logo.png" alt="Lanvio" width="140" style="border-radius: 28px;"/>
-  <h1>Lanvio: LAN Speed Test</h1>
-  <p><b>Measure the real speed of your Wi-Fi and LAN. Your phone is the server.</b></p>
+  <h1>Lanvio: LAN Speed Test Server</h1>
+  <p><b>Local network and WiFi speed test. Your phone is the server, no internet needed.</b></p>
 
   <a href="https://play.google.com/store/apps/details?id=com.egeainc.lanvio">
     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="76"/>
@@ -28,9 +28,17 @@
 
 ## Your network, really measured
 
-Lanvio turns your phone or tablet into a speed test server for your local network. From a computer, another phone or a tablet, open the address Lanvio shows in any browser and measure the real speed between those devices, over Wi-Fi or cable. Nothing to install on the other end, and no internet involved.
+Is it your internet or your WiFi? Lanvio measures the speed of your local network, between your own devices, without using the internet.
 
-Perfect to find out what your router really delivers, compare 2.4 GHz with 5 GHz, find the spots where Wi-Fi drops, or validate a network install.
+Your phone or tablet becomes a LAN speed test server: open its address in the browser of a computer, a tablet or another phone and start the test. There is nothing to install on the other end.
+
+**What it is for**
+
+- Finding out whether the problem is your WiFi or your provider: if the local network is fast, it isn't the WiFi.
+- Comparing rooms, 2.4 GHz with 5 GHz, or before and after moving the router.
+- Testing a repeater, a mesh system or an Ethernet cable.
+- Seeing whether the WiFi is what slows down copies to a NAS.
+- Checking throughput and bufferbloat after a network install.
 
 <div align="center">
   <img src="./assets/en/captura1.png" alt="Measure your real network" width="190"/>
